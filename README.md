@@ -14,3 +14,7 @@ Unofficial portfolio concept website for Silong Slow Bar, a coffee shop in Tagay
 - `lib/hours.ts`: opening hours, including the December 2026 Tuesday schedule
 - `app/opengraph-image.jpg`: link preview image
 - `public/images`: logo and photos
+
+## Private preview
+
+`proxy.ts` locks every built page and image behind a password. Set `SITE_PASSWORD` in the host's environment variables, then sign in with any username. `npm run dev` stays open. Get the shop's permission before removing the lock.
